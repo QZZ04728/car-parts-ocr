@@ -1,0 +1,19 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 运行产物
+报警截图/
+检测截图/
+*.log
+
+# 编辑器
+.idea/
+.vscode/
+
+# 本地数据
+test.mp4
+audio/
